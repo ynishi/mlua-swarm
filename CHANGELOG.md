@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.32.2](https://github.com/ynishi/mlua-swarm/compare/v0.32.1...v0.32.2) - 2026-12-19
+
+### Other
+
+- *(release)* build the Apple Silicon binary on macos-15
+- *(deps)* move to rusqlite 0.43 and agent-block 0.44
+- update Cargo.toml dependencies
+
 ## [0.32.1](https://github.com/ynishi/mlua-swarm/compare/v0.32.0...v0.32.1) - 2026-10-19
 
 ### Added
