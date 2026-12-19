@@ -9,7 +9,7 @@
 # default `serve` (HTTP) CMD. The io.modelcontextprotocol.server.name
 # LABEL below must stay in sync with server.json's top-level "name".
 
-FROM rust:1.88-bookworm AS builder
+FROM rust:1.89-bookworm AS builder
 WORKDIR /build
 COPY . .
 RUN cargo build --release --package mlua-swarm-cli --bin mse

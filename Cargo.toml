@@ -11,7 +11,7 @@ members = [
 
 [workspace.package]
 edition = "2021"
-rust-version = "1.88"
+rust-version = "1.89"
 license = "MIT OR Apache-2.0"
 authors = ["Yutaka Nishimura <ytk.nishimura@gmail.com>"]
 repository = "https://github.com/ynishi/mlua-swarm"
@@ -31,8 +31,8 @@ lto = "thin"
 [workspace.dependencies]
 mlua-flow-ir = "0.4.0"
 mlua-isle = { version = "0.10.0", features = ["pool", "tokio"] }
-rusqlite-isle = { version = "0.6", features = ["tokio"] }
-rusqlite = { version = "0.40", features = ["bundled"] }
+rusqlite-isle = { version = "0.7", features = ["tokio"] }
+rusqlite = { version = "0.43", features = ["bundled"] }
 semver = { version = "1", features = ["serde"] }
 schemars = "1"
 hmac = "0.12"
@@ -49,8 +49,8 @@ serde_yaml = "0.9"
 minijinja = "2"
 mlua = { version = "0.12", features = ["lua54", "vendored", "serde"] }
 tempfile = "3"
-agent-block-core = "0.42.0"
-agent-block-types = "0.42.0"
+agent-block-core = "0.44.0"
+agent-block-types = "0.44.0"
 llm-extract = "0.1"
 axum = { version = "0.7", features = ["ws"] }
 futures-util = "0.3"
